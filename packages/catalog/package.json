@@ -18,7 +18,7 @@
     "@tanstack/react-query": "^5.48.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.23.1"
+    "react-router-dom": "^6.30.4"
   },
   "devDependencies": {
     "@rsbuild/core": "^0.6.6",
